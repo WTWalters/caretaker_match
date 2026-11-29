@@ -8,8 +8,7 @@ import "@/styles/ctm-site.css";
  *
  * The `.ctm-site` wrapper is load-bearing: every rule in ctm-site.css and the
  * three page stylesheets is scoped under it (or under .ctm-home / .ctm-ccp /
- * .ctm-hs), so none of this design leaks into /demo, /team, or /updatedCTM,
- * which still run on Tailwind + globals.css.
+ * .ctm-hs).
  */
 export default function SiteLayout({
   children,

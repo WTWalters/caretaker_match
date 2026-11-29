@@ -1,9 +1,7 @@
 /**
  * CaretakerMatch marketing site configuration.
  *
- * Form delivery is configured server-side in src/app/api/contact/route.ts and
- * driven by environment variables — see .env.example. Nothing about the
- * delivery provider is exposed to the browser.
+ * Contact is by email (mailto links); there is no form backend.
  */
 
 export const CONTACT_EMAIL = "hamid.sabet@caretakermatch.com";
