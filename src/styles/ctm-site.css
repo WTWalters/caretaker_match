@@ -1,6 +1,6 @@
 /* CaretakerMatch — shared marketing-site base.
    Everything here is scoped under .ctm-site so it cannot leak into
-   /demo, /team, or /updatedCTM, which still use Tailwind + globals.css.
+   other routes.
 
    Page-specific styles live in ctm-home.css, ctm-ccp.css, ctm-hs.css and are
    ported verbatim from the static HTML Hamid supplied. This file only adds
@@ -8,7 +8,7 @@
    pages and a working mobile navigation. */
 
 /* Smooth scrolling is anchored to pages that actually contain the site, so it
-   does not change behaviour on /demo, /team or /updatedCTM. */
+   is scoped to the marketing pages. */
 html:has(.ctm-site) {
   scroll-behavior: smooth;
 }

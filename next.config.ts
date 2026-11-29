@@ -21,6 +21,12 @@ const nextConfig: NextConfig = {
         destination: "/community-care-partner",
         permanent: true,
       },
+      // Unlisted demo/team/draft pages were retired in Nov 2026.
+      { source: "/demo", destination: "/", permanent: false },
+      { source: "/demo/:path*", destination: "/", permanent: false },
+      { source: "/team", destination: "/", permanent: false },
+      { source: "/updatedCTM", destination: "/", permanent: false },
+      { source: "/updatedCTM/:path*", destination: "/", permanent: false },
     ];
   },
 

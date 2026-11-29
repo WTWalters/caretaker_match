@@ -1,5 +1,5 @@
 /* CaretakerMatch — homepage styles
-   Scoped under .ctm-home so it cannot leak into /demo, /team, or /updatedCTM.
+   Scoped under .ctm-home.
    Ported verbatim from the static HTML supplied by Hamid. */
 
 .ctm-home {--paper:#F7F6F0; --paper-deep:#EEEBDE; --ink:#1B241E; --ink-soft:#5B6459;

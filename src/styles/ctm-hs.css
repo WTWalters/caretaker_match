@@ -1,5 +1,5 @@
 /* CaretakerMatch — Health Systems page styles
-   Scoped under .ctm-hs so it cannot leak into /demo, /team, or /updatedCTM.
+   Scoped under .ctm-hs.
    Ported verbatim from the static HTML supplied by Hamid. */
 
 .ctm-hs {--paper:#F7F6F0; --paper-deep:#EEEBDE; --ink:#1B241E; --ink-soft:#5B6459;

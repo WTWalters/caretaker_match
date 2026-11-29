@@ -1,5 +1,5 @@
 /* CaretakerMatch — Community Care Partner page styles
-   Scoped under .ctm-ccp so it cannot leak into /demo, /team, or /updatedCTM.
+   Scoped under .ctm-ccp.
    Ported verbatim from the static HTML supplied by Hamid. */
 
 .ctm-ccp {--paper:#F7F6F0; --paper-deep:#EEEBDE; --ink:#1B241E; --ink-soft:#5B6459;
